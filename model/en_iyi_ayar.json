@@ -1,0 +1,8 @@
+{
+  "learning_rate": 0.01,
+  "batch_size": 32,
+  "optimizer": "RMSprop",
+  "dropout_rate": 0.5,
+  "base_filters": 128,
+  "dense_units": 128
+}
