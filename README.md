@@ -7,9 +7,9 @@ DATASET-3 (Rice Leaf Disease): Bacterialblight, Blast, Brownspot, Tungro.
 | Dosya | Açıklama |
 |---|---|
 | `Rice_Leaf_Disease_Colab.ipynb` | Projenin tamamı: veri bölme, kendi CNN, Optuna + Random Search, 4 transfer modeli, test metrikleri, Gradio uygulaması. Colab'da (T4 GPU) baştan sona çalıştırılmıştır; tüm çıktılar hücrelerin altındadır. |
-| `Pirinc_Yapragi_Uygulama.html` | Kullanıcı uygulaması: çift tıklayınca tarayıcıda açılır, kurulum ve internet gerektirmez. Final CNN ağırlıkları dosyanın içine gömülüdür, tahmin TensorFlow.js ile tarayıcıda yapılır. |
-| `model/final_cnn.weights.h5` | Notebook'ta eğitilen final CNN ağırlıkları. |
-| `model/en_iyi_ayar.json` | Optuna'nın bulduğu en iyi hiperparametreler. |
+| `Pirinc_Yapragi_Uygulama.html` | Kullanıcı uygulaması: çift tıklayınca tarayıcıda açılır, kurulum ve internet gerektirmez. Seçilen model (MobileNetV3Large) dosyanın içine gömülüdür, tahmin TensorFlow.js ile tarayıcıda yapılır. |
+| `model/MobileNetV3Large.weights.h5` | Doğrulama sonuçlarına göre seçilen modelin (MobileNetV3Large) eğitilmiş ağırlıkları. |
+| `Derin_Ogrenme_Donem_Odevi_Raporu.docx` | Proje raporu. |
 
 ## Uygulamayı çalıştırma
 
